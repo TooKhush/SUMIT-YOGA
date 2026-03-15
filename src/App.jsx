@@ -18,7 +18,7 @@ const INSTRUCTOR = {
   name: "Master Somit", 
   role: "Founder & Lead Master Teacher",
   bio: "With decades of experience deeply rooted in the traditions of Indian culture and spirituality, our lead instructor guides you through authentic Hatha, Ashtanga, and profound meditation practices right by the Ganges.",
-  image: "https://images.unsplash.com/photo-1552058544-f2b08422138a?auto=format&fit=crop&q=80&w=800&h=800", // <-- 📸 PASTE INSTRUCTOR IMAGE URL HERE
+  image: "sumit.jpg", // <-- 📸 PASTE INSTRUCTOR IMAGE URL HERE
   cert: "E-RYT 500"
 };
 
@@ -88,19 +88,20 @@ export default function App() {
         
         {/* 👇 📸 PASTE YOUR HERO BACKGROUND IMAGE URL BELOW IN THE 'backgroundImage' STYLE 👇 */}
         <div 
-          className="absolute inset-0 z-0 bg-cover bg-center bg-no-repeat opacity-50 mix-blend-overlay"
-          style={{ backgroundImage: "url('https://images.unsplash.com/photo-1545389336-cf090694435e?auto=format&fit=crop&q=80&w=2000')" }}
+          className="absolute inset-0 z-0 bg-cover bg-center bg-no-repeat "
+          style={{ backgroundImage: "url('/vns.jpg')" }}
         ></div>
 
-        <div className="absolute inset-0 z-0 bg-gradient-to-br from-indigo-100/80 via-blue-50/50 to-purple-100/60 backdrop-blur-[2px]"></div>
-        <div className="absolute inset-0 z-0 opacity-30" style={{ backgroundImage: 'radial-gradient(circle at center, #ffffff 0%, transparent 70%)' }}></div>
+        <div className="absolute inset-0 z-0 bg-gradient-to-br from-indigo-100/80 via-blue-50/50 to-purple-100/50 backdrop-blur-[2px]"></div>
+        <div className="absolute inset-0 z-0 opacity-30" style={{ backgroundImage: 'radial-gradient(circle at center, #ffffff 0%, transparent 60%)' }}></div>
         
         {/* Background Large Text */}
-        <div className="absolute bottom-0 w-full text-center z-0 overflow-hidden translate-y-1/4">
-          <h1 className="text-[18vw] leading-none font-bold text-slate-800/5 select-none tracking-tighter">
-            Somit Yoga
-          </h1>
-        </div>
+<div className="absolute bottom-0 w-full text-center z-0 pointer-events-none">
+  <h1 className="text-[18vw] leading-none font-bold text-slate-900/40 select-none tracking-tighter 
+  [mask-image:linear-gradient(to_top,transparent,black_40%)]">
+    Somit Yoga
+  </h1>
+</div>
 
         <div className="relative z-10 max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 flex flex-col items-center text-center">
           
@@ -347,7 +348,7 @@ export default function App() {
             <div className="relative group">
               <div className="aspect-[4/3] rounded-3xl overflow-hidden border border-white/20 shadow-[0_20px_40px_rgba(0,0,0,0.5)] transition-transform duration-500 group-hover:-translate-y-2">
                 {/* 👇 📸 PASTE YOUR ROOM/GUEST HOUSE IMAGE URL IN THE 'src' BELOW 👇 */}
-                <img src="https://images.unsplash.com/photo-1522771731470-8ee115d7102e?auto=format&fit=crop&q=80&w=1000" alt="Ashram Room" className="w-full h-full object-cover" />
+                <img src="/yogatr.jpg" alt="Ashram Room" className="w-full h-full object-cover" />
               </div>
               <div className="absolute -bottom-8 -left-8 backdrop-blur-xl bg-white/10 border border-white/20 text-white p-6 rounded-2xl shadow-[0_8px_32px_0_rgba(0,0,0,0.3)] max-w-xs hidden md:block">
                 <div className="flex gap-1 text-amber-400 mb-2">
